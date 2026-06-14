@@ -17,9 +17,11 @@ npm install
 npm run dev
 ```
 
-The dev server binds to `0.0.0.0:5173` by default so it works in local and cloud workspaces. In a cloud
-workspace, open the forwarded/preview URL for port `5173` instead of typing `localhost:5173` directly in
-your own browser.
+The dev server binds to `0.0.0.0:5173` by default so it works in local and cloud workspaces.
+
+- If you run the app on your own computer, open `http://localhost:5173`.
+- If you run the app in a cloud workspace, `localhost:5173` only works inside that cloud machine. Open the
+  Cursor forwarded/preview URL for port `5173` from your browser instead.
 
 For a production preview:
 
